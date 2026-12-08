@@ -1,4 +1,4 @@
-# Bangla Food Review Sentiment Classifier
+# Bangla Food Review Sentiment Analysis
 An end-to-end Natural Language Processing (NLP) and Machine Learning pipeline built to classify customer satisfaction from Bangla food and restaurant reviews.
 
 ## Motivation
